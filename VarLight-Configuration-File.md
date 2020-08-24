@@ -10,7 +10,7 @@ Default value: `glowstone_dust`
 
 Description: Allows you to customize which Item should be used to update Custom Light sources
 
-## Consume LUI
+## Consume LUI (Added in VarLight 1.12.4)
 
 Configuration Key: `consume-lui`
 
