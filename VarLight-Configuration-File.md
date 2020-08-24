@@ -10,6 +10,14 @@ Default value: `glowstone_dust`
 
 Description: Allows you to customize which Item should be used to update Custom Light sources
 
+## Consume LUI
+
+Configuration Key: `consume-lui`
+
+Accepts: Boolean value (`true` or `false`)
+
+Description: When enabled, your LUI will not be consumed while using the item (even in survival mode), Disables dropping LUI if `reclaim` is set to `true` to prevent Easy Duping.
+
 ## Autosave
 
 Configuration Key: `autosave`
