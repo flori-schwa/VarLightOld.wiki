@@ -1,3 +1,5 @@
+_This page is a Work in Progress (WIP)_
+
 VarLight has 8 built-in commands, their usage and behaviour is documented here.  
 All commands have full Tab-completion
 
