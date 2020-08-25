@@ -1,1 +1,4 @@
 Welcome to the VarLight wiki!
+
+ - [Configuration Wiki](https://github.com/flori-schwa/VarLight/wiki/VarLight-Configuration-File)
+ - [Commands Wiki](https://github.com/flori-schwa/VarLight/wiki/Commands)
